@@ -12,6 +12,7 @@ Liste des tâches à compléter
 - faire un système abstrait de dash
 - ajouter un système de points de vie
 - ajouter les frames d'invincibilité (après s'être fait toucher)
+- ajouter un système d'évolution simple: quand on appuie sur une touche, le personnage disparaît et un autre apparaît à sa place, contrôlé par le même joueur
 
 # Menus d'accueil
 - Pab- faire passer la détection de manettes/claviers dans l'écran de création de partie
