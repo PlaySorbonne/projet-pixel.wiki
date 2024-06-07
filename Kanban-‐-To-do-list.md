@@ -1,9 +1,9 @@
 Liste des tâches à compléter
 
-# En cours:
+# En cours
 
-## Programmation:
-# Général:
+## Programmation
+# Général
 //
 
 # Base gameplay character
@@ -13,17 +13,17 @@ Liste des tâches à compléter
 - ajouter un système de points de vie
 - ajouter les frames d'invincibilité (après s'être fait toucher)
 
-# Menus d'accueil:
+# Menus d'accueil
 - Pab- faire passer la détection de manettes/claviers dans l'écran de création de partie
 - ajouter les paramètres de création de partie (temps limite/stade initial d'évolution)
 - ajouter un écran de fin de partie qui renvoie vers l'écran de création de partie
 - ajouter un classement des joueurs à l'écran de fin de partie
 
-## Art/Animation:
+## Art/Animation
 //
 
-## Musique/SFX:
+## Musique/SFX
 //
 
-# Finies:
+# Finies
 - faire le kanban loul
