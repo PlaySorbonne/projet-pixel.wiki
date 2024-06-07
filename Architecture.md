@@ -1,0 +1,1 @@
+description de l'architecture logicielle du projet
