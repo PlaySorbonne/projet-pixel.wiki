@@ -1,5 +1,7 @@
 Welcome to the projet-pixel wiki!
 
+## Liste des tâches à compléter:
+https://github.com/orgs/PlaySorbonne/projects/6
 
 ## Technologie:
 - Godot 4.2.2
